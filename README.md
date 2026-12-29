@@ -1,12 +1,18 @@
 # Mini Football
 
+A 3D football game that combines sports and action. Players must defeat opponents, collect coins and score a goal to win.
+
 [Play on itch.io](https://jagung-production.itch.io/mini-football) · [Trailer](https://youtu.be/PfT0BMlK3Bw) · [Portfolio](https://afriza-jein.vercel.app/en/)
 
 [![Mini Football gameplay](https://afriza-jein.vercel.app/media/football.webp)](https://youtu.be/PfT0BMlK3Bw)
 
+## My contribution and use of AI
+
+I used AI throughout the development of Mini Football, from planning concepts and designing mechanics to creating assets, designing interfaces, writing code, testing in Unity and publishing on itch.io. I guided the AI according to each game’s goals, reviewed the results and refined anything that felt off during playtesting.
+
 ## When does a goal count?
 
-I programmed the mission sequence and HUD in Unity and C# with AI assistance. Players earn the chance to score by defeating opponents and collecting their coins.
+Players unlock the goal by defeating opponents and collecting their coins.
 
 | Event | Mission response |
 | --- | --- |
